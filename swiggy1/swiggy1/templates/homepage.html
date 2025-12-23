@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Swiggy Home Page</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: white;
+        }
+
+        /* Header */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 80px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #fc5b0a;
+        }
+
+        .nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        .signup {
+            background-color: #fc8019;
+            color: #fff;
+            padding: 8px 16px;
+            border-radius: 4px;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 80px;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .search-box {
+            display: flex;
+            max-width: 600px;
+        }
+
+        .search-box input {
+            flex: 1;
+            padding: 15px;
+            font-size: 16px;
+            border: 1px solid #ddd;
+            outline: none;
+        }
+
+        .search-box button {
+            padding: 15px 30px;
+            background-color: #fc8019;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        /* Categories */
+        .categories {
+            padding: 40px 80px;
+        }
+
+        .categories h2 {
+            margin-bottom: 20px;
+        }
+
+        .cards {
+            display: flex;
+            gap: 20px;
+        }
+
+        .card {
+            width: 200px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">Swiggy</div>
+        <div class="nav">
+            <a href="#">Login</a>
+            <a href="#" class="signup">Sign Up</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Hungry?</h1>
+        <p>Order food from your favourite restaurants near you</p>
+
+        <div class="search-box">
+            <input type="text" placeholder="Enter your delivery location">
+            <button>FIND FOOD</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Popular Cuisines</h2>
+
+        <div class="cards">
+            <div class="card">
+                <img src="https://biriyanizone.com/images/763x848_img1.png">
+                <h3>Biryani</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://media.istockphoto.com/id/1442417585/photo/person-getting-a-piece-of-cheesy-pepperoni-pizza.jpg?s=612x612&w=0&k=20&c=k60TjxKIOIxJpd4F4yLMVjsniB4W1BpEV4Mi_nb4uJU=">
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://assets.epicurious.com/photos/5c745a108918ee7ab68daf79/1:1/w_2503,h_2503,c_limit/Smashburger-recipe-120219.jpg">
+                <h3>Burgers</h3>
+            </div>
+
+            <div class="card">
+                <img src="https://t3.ftcdn.net/jpg/03/01/97/86/360_F_301978652_O0aPwap1JaEVaAhj3mIlbqNnJGmRyCzC.jpg">
+                <h3>Desserts</h3>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
+
+
